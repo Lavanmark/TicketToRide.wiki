@@ -9,5 +9,6 @@
 
 - Lily Carlson (L.Hamelaswood@gmail.com)
 - Tyler Draughon (TDraughon@gmail.com)
+- Michael Gardanier (mgardanier@gmail.com)
 - Joseph Hansen (josephmhansen@gmail.com)
 - Kaylee Maughan (kayleemaughan@gmail.com)
